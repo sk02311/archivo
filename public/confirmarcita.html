@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Confirmación Cita</title>
+</head>
+
+<body>
+	<!-- Modal Confirmación de Cita -->
+<div class="modal fade" id="modalConfirmar" tabindex="-1">
+  <div class="modal-dialog">
+    <form id="formConfirmar" method="post" action="confirmar.php" class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Confirmar Cita</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Depto:</strong> <span id="confDepto"></span></p>
+        <p><strong>Expediente:</strong> <span id="confNoexp"></span></p>
+        <p><strong>Fecha:</strong> <span id="confFecha"></span></p>
+        <p><strong>Hora:</strong> <span id="confHora"></span></p>
+        <p><strong>Diagnóstico:</strong> <span id="confDiag"></span></p>
+
+        <!-- Campos ocultos para enviar al PHP -->
+        <input type="hidden" name="noexp" id="hiddenNoexp">
+        <input type="hidden" name="fechacita" id="hiddenFecha">
+        <input type="hidden" name="horacita" id="hiddenHora">
+      </div>
+      <div class="modal-footer">
+        <button type="submit" class="btn btn-success">✅ Confirmar asistencia</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
+<script>
+// Simulación: contenido leído del QR
+function abrirModalConfirmacion(contenidoQR) {
+  // Ejemplo de contenido: "Depto:MODULO1|Exp:89|Fecha:2026-06-25|Hora:08:40|Diag:CONSULTA GENERAL"
+  let partes = contenidoQR.split("|");
+  let datos = {};
+  partes.forEach(p => {
+    let [clave, valor] = p.split(":");
+    datos[clave.trim()] = valor.trim();
+  });
+
+  // Mostrar en el modal
+  document.getElementById("confDepto").innerText = datos["Depto"];
+  document.getElementById("confNoexp").innerText = datos["Exp"];
+  document.getElementById("confFecha").innerText = datos["Fecha"];
+  document.getElementById("confHora").innerText = datos["Hora"];
+  document.getElementById("confDiag").innerText = datos["Diag"];
+
+  // Rellenar los inputs ocultos
+  document.getElementById("hiddenNoexp").value = datos["Exp"];
+  document.getElementById("hiddenFecha").value = datos["Fecha"];
+  document.getElementById("hiddenHora").value = datos["Hora"];
+
+  // Abrir modal
+  var modal = new bootstrap.Modal(document.getElementById('modalConfirmar'));
+  modal.show();
+}
+</script>

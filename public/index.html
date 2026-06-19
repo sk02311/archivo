@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Agenda Médica</title>
+    <link rel="stylesheet" href="../css/style2.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">
+            <img src="../img/logo.png" alt="Logo Secretaria de Salud">
+            <h1>Agenda Médica CAISES San Felipe</h1>
+        </div>
+
+        <form action="../js/login.php" method="POST" class="login-form">
+            <h2>Iniciar Sesión</h2>
+            
+            <label for="rfc">RFC:</label>
+            <input type="text" id="rfc" name="rfc" placeholder="Ingrese su RFC" required maxlength="13" style="text-transform: uppercase;">
+
+            <label for="pass">Contraseña:</label>
+            <input type="password" id="pass" name="pass" placeholder="Ingrese su contraseña" required>
+
+			<button type="submit">Ingresar</button>
+
+            <div class="links">
+                <br><a href="../js/recuperar.php">¿Olvidaste tu contraseña?</a><br>
+                <a href="../js/registro_form.php">Crear nueva cuenta</a>
+            </div>
+        </form>
+		<footer>
+    		<p>2026 <a href="https://www.linkedin.com/in/skiel-mr/">@Skiel</a> Todos los derechos reservados.</p>
+		</footer>
+    </div>
+</body>
+</html>	

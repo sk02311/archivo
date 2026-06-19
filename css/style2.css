@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* organiza en columna */
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+}
+
+/* Contenedor principal ocupa toda la página */
+.login-container {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 1200px; /* límite opcional para pantallas grandes */
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* Logos */
+.header-logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    background-color: #f4f7f6;
+    padding: 8px 30px;
+}
+
+.header-logos h1 {
+    flex: 1;
+    font-size: 1.5rem;
+    color: #221C7B;
+}
+
+/* Inputs con el mismo estilo */
+input, select, textarea {
+    display: block;
+    width: 100%;              /* ocupa todo el ancho disponible */
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #E5F2F7;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    background: white;
+    box-sizing: border-box;
+}
+
+/* Botones */
+button {
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 48%;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 1%;
+}
+
+button:hover {
+    background-color: #221C7B;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: flex-start; /* elementos alineados a la izquierda */
+  align-items: center;
+  gap: 15px; /* espacio entre botón y texto */
+  padding: 5px 10px;
+}
+
+.footer-content p {
+  margin: 0;
+}
+/* Contenedor de botones */
+.form-buttons {
+    display: flex;
+    justify-content: center;   /* centra los botones */
+    gap: 15px;                 /* espacio entre ellos */
+    margin-top: 20px;
+}
+
+/* Estilo uniforme para todos los botones */
+.form-buttons button {
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex: 1;                   /* todos ocupan el mismo ancho */
+    max-width: 150px;          /* límite opcional */
+}
+
+.form-buttons button:hover {
+    background-color: #221C7B;
+}

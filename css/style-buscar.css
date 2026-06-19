@@ -1,0 +1,112 @@
+/* Contenedor principal */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9fc;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado con logos */
+.header-logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #004080;
+    padding: 15px 30px;
+    color: white;
+}
+
+.header-logos img {
+    height: 70px;
+    width: auto;
+}
+
+.header-logos h1 {
+    flex: 1;
+    text-align: center;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+/* Título */
+h1 {
+    color: #004080;
+    margin-top: 20px;
+}
+
+/* Formulario */
+form {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccd;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+/* Botones */
+form button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 5px;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: #218838;
+}
+
+/* Tabla de resultados */
+table {
+    margin: 20px auto;
+    width: 90%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #004080;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #004080;
+    color: white;
+    margin-top: 30px;
+}
+@charset "utf-8";
+/* CSS Document */
+

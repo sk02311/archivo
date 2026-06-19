@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+	<script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js"></script>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+</head>
+
+<body>
+	<h3>📷 Escanear QR de cita</h3>
+	<div id="reader" style="width:300px;"></div>
+</body>
+</html>
+<script>
+function onScanSuccess(decodedText, decodedResult) {
+  // decodedText = contenido del QR
+  abrirModalConfirmacion(decodedText); // función que ya hicimos
+}
+
+function onScanFailure(error) {
+  console.warn(`Error de escaneo: ${error}`);
+}
+
+let html5QrcodeScanner = new Html5QrcodeScanner(
+  "reader", 
+  { fps: 10, qrbox: 250 }, 
+  false
+);
+html5QrcodeScanner.render(onScanSuccess, onScanFailure);
+</script>
